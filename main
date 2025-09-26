@@ -1,0 +1,42 @@
+public class Cinejava {
+    String tituloFilme;
+    private double lançamento;
+    private int valorAluguel;
+    private String nomeCliente;
+    private double valorFilme;
+    private int filmesCliente;
+
+    private Cinejava(String tituloFilme, double lançamento, double valorAluguel, String nomeCliente, double valorFilme, int filmesCliente) {
+
+    }
+    public void setLançamento(double lançamento) {
+        this.lançamento = lançamento;
+    }
+        public void settitulo(String tituloFilme) {
+            this.tituloFilme = tituloFilme;
+            if (tituloFilme == null);
+        }
+
+    public double getValorAluguel() {
+        return valorAluguel;
+    }
+
+    public String getNomeCliente() {
+        return nomeCliente;
+    }
+
+    public double getValorFilme() {
+        this.valorFilme = valorFilme;
+        if (valorFilme <= 0) ;
+        throw new IllegalArgumentException("Erro tente novamente");
+    }
+
+    public double getFilmesCliente() {
+        return filmesCliente;
+        if (filmesCliente == null);
+        throw new IllegalArgumentException("Aluguel de filmes inválido: ");
+    }
+
+
+    }
+
